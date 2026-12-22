@@ -271,16 +271,15 @@ I'm interested in technology business partnering, digital transformation, AI-ena
 </details>
 
 ---
-
 <!-- ===================== GITHUB STATS ===================== -->
 ## 📊 GitHub Stats
 
 <p align="center">
   <a href="https://github.com/safayetsadhin">
-    <img height="180" src="https://github-readme-stats.shion.dev/api?username=safayetsadhin&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub stats" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=safayetsadhin&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
   </a>
   <a href="https://github.com/safayetsadhin?tab=repositories">
-    <img height="180" src="https://github-readme-stats.shion.dev/api/top-langs/?username=safayetsadhin&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=safayetsadhin&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
   </a>
 </p>
 
@@ -294,11 +293,14 @@ I'm interested in technology business partnering, digital transformation, AI-ena
 ## 📈 Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=safayetsadhin&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Contribution graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/safayetsadhin/safayetsadhin/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/safayetsadhin/safayetsadhin/output/snake.svg" width="100%" alt="Contribution snake animation" />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=safayetsadhin&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=safayetsadhin&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies" />
 </p>
 
 ---
@@ -314,19 +316,6 @@ I'm interested in technology business partnering, digital transformation, AI-ena
   <a href="https://x.com/safayet_dev"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://instagram.com/safayet_sadhin"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://discord.gg/RuaMHN3H"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-</p>
-
-<p align="center">
-  <a href="https://wa.me/8801977989963?text=Hello%20Safayet%2C%20I%20found%20you%20on%20GitHub%20%F0%9F%91%8B">
-    <img src="https://img.shields.io/badge/%F0%9F%92%AC%20Chat%20on%20WhatsApp-25D366?style=for-the-badge" alt="Chat on WhatsApp" />
-  </a>
-  <a href="mailto:sadhinv@gmail.com?subject=Hello%20Safayet%20%F0%9F%91%8B">
-    <img src="https://img.shields.io/badge/%F0%9F%93%A9%20Send%20an%20Email-38BDF8?style=for-the-badge" alt="Send an email" />
-  </a>
-</p>
-
-<p align="center">
-  📞 <b>+880 1977-989963</b> (WhatsApp) &nbsp;•&nbsp; 📧 <b>sadhinv@gmail.com</b> &nbsp;•&nbsp; 📍 Dhaka, Bangladesh
 </p>
 
 ---
